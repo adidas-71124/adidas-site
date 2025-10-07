@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تسجيل الدخول — Adidas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="map.css">
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <div class="login-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas Logo" class="login-logo">
+      <h2>تسجيل الدخول</h2>
+      <!-- الفورم يرسل المستخدم للصفحة الرئيسية -->
+      <form action="index.html" method="get">
+        <label for="username">اسم المستخدم</label>
+        <input type="text" id="username" placeholder="أدخل اسم المستخدم" required>
+
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" placeholder="example@mail.com" required>
+
+        <label for="password">كلمة السر</label>
+        <input type="password" id="password" placeholder="••••••••" required>
+
+        <button type="submit" class="btn btn-primary btn-block">دخول</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

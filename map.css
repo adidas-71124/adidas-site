@@ -1,0 +1,28 @@
+/* ... نفس التنسيقات السابقة ... */
+
+
+/* -- Logo -- */
+.logo-img{height:28px;margin-right:8px;vertical-align:middle}
+
+
+/* -- Login Page -- */
+.login-body{display:flex;align-items:center;justify-content:center;height:100vh;background:linear-gradient(135deg,#f6f7fb,#e9efff)}
+.login-container{max-width:400px;width:100%;padding:20px}
+.login-card{background:#fff;padding:28px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08);text-align:center}
+.login-logo{height:40px;margin-bottom:16px}
+.login-card h2{margin-bottom:20px}
+.login-card form{display:flex;flex-direction:column;gap:14px;text-align:right}
+.login-card label{font-size:14px;font-weight:600;color:#333}
+.login-card input{padding:12px;border:1px solid #ddd;border-radius:10px;font-size:14px}
+.btn-block{width:100%;margin-top:10px}
+.main-nav a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: background 0.3s;
+}
+.main-nav a:hover {
+  background: rgba(0,0,0,0.06);
+  border-radius: 6px;
+}
